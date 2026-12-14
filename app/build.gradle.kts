@@ -43,4 +43,5 @@ dependencies {
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
     implementation("androidx.recyclerview:recyclerview:1.4.0")
+    implementation("org.maplibre.gl:android-sdk:13.6.1")
 }

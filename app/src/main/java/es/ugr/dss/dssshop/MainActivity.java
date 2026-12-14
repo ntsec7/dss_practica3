@@ -35,6 +35,13 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        Button btnStore= findViewById(R.id.btnStoresMap);
+
+        btnStore.setOnClickListener(v -> {
+            Intent intent= new Intent(MainActivity.this, MapsActivity.class);
+            startActivity(intent);
+        });
+
         recyclerProducts = findViewById(R.id.recyclerProducts);
 
         recyclerProducts.setLayoutManager(
