@@ -42,12 +42,18 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        Button btnAdmin= findViewById(R.id.btnAdmin);
+
+        btnAdmin.setOnClickListener( v -> {
+            Intent intent= new Intent(MainActivity.this, AdminActivity.class);
+            startActivity(intent);
+        });
+
         recyclerProducts = findViewById(R.id.recyclerProducts);
 
         recyclerProducts.setLayoutManager(
                 new LinearLayoutManager(this));
 
-        loadProducts();
     }
 
     private void loadProducts() {
@@ -67,7 +73,7 @@ public class MainActivity extends AppCompatActivity {
 
                         List<Product> products = response.body();
 
-                        if (products == null || products.isEmpty()) {
+                        if (products == null) {
                             return;
                         }
 
@@ -82,4 +88,11 @@ public class MainActivity extends AppCompatActivity {
                     }
                 });
     }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        loadProducts();
+    }
+
 }

@@ -179,7 +179,7 @@ public class CartActivity extends AppCompatActivity {
                             .setMessage(
                                     "Order ID: " + order.getOrderId() +
                                             "\nStatus: " + order.getStatus() +
-                                            "\nTotal: " + order.getTotal() + " €"
+                                            "\nTotal: " + String.format("%.2f", order.getTotal()) + " €"
                             )
                             .setPositiveButton("OK", (dialog, which) -> {
                                 finish();

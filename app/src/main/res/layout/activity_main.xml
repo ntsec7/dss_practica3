@@ -24,6 +24,13 @@
         android:text="View Store Map"
         android:layout_margin="8dp" />
 
+    <Button
+        android:id="@+id/btnAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product Administration"
+        android:layout_margin="8dp" />
+
     <androidx.recyclerview.widget.RecyclerView
     android:id="@+id/recyclerProducts"
     android:layout_width="match_parent"
